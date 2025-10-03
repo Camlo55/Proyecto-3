@@ -1,0 +1,55 @@
+.layout{
+  display: flex;
+}
+
+main{
+  display: block;
+  font-family: 'Merriweather', serif;
+  font-size: 18px;
+  color: #333;
+  padding: 1rem;
+}
+#navbar{
+  display: none;
+}
+@media (min-width: 1024px) {
+  #navbar {
+    display: block;
+    position: fixed;
+    height: 100vh;
+    width: 300px;
+    left: 0;
+    top: 0;
+    border-right: 3px solid #000;
+    background-color: #ddd;
+    padding: 1rem;
+  }
+  #navbar a {
+    display: block;
+    white-space: nowrap;
+    padding: 0.5rem 0;
+    text-decoration: none;
+    color: #000;
+  }
+
+  #navbar a:hover {
+    background-color: #bbb;
+  }
+  main {
+    margin-left: 400px;
+    padding: 1rem;
+  }
+}
+
+figure{
+  margin: 1rem 0;
+  text-align: center;
+}
+.fotos {
+  width: 230px;
+  height: 270px;
+  object-fit: cover;
+  display: inline-block;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+}
